@@ -1,73 +1,65 @@
-# React + TypeScript + Vite
+# 🐾 Veterinary Patient Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una aplicación web desarrollada con **React + TypeScript** para gestionar el seguimiento de pacientes de una veterinaria.
 
-Currently, two official plugins are available:
+Este proyecto fue creado como parte de mi proceso de aprendizaje y tiene como objetivo demostrar mis conocimientos en el desarrollo de aplicaciones frontend modernas utilizando herramientas ampliamente utilizadas en la industria.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tecnologías utilizadas
 
-## React Compiler
+* React
+* TypeScript
+* Vite
+* React Hook Form
+* Zustand
+* Redux DevTools (para inspeccionar el estado de Zustand)
+* React Toastify
+* Tailwindcss
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📋 Funcionalidades
 
-## Expanding the ESLint configuration
+* Registrar nuevos pacientes.
+* Validación de formularios con React Hook Form.
+* Listado dinámico de pacientes.
+* Editar la información de un paciente.
+* Eliminar pacientes.
+* Persistencia del estado mediante Zustand.
+* Integración con Redux DevTools para inspeccionar el estado de la aplicación.
+* Notificaciones amigables utilizando React Toastify.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📸 Características del proyecto
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+La aplicación permite gestionar la información de los pacientes de una veterinaria mediante un formulario con los siguientes campos:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* Nombre del paciente
+* Nombre del propietario
+* Correo electrónico
+* Fecha de alta
+* Síntomas
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Cada registro puede ser editado o eliminado desde el listado principal.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🎯 Objetivo del proyecto
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Este proyecto forma parte de mi portafolio como desarrollador frontend.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Mi objetivo es practicar conceptos fundamentales como:
+
+* Manejo de estado global con Zustand.
+* Gestión y validación de formularios.
+* Componentes reutilizables.
+* Arquitectura básica de una aplicación React.
+* Uso de TypeScript para escribir código más seguro y mantenible.
+* Buenas prácticas en el desarrollo de interfaces de usuario.
+
+## 💡 Lo que aprendí
+
+Durante el desarrollo de este proyecto reforcé conocimientos sobre:
+
+* Creación de aplicaciones con Vite.
+* Tipado de componentes y estados con TypeScript.
+* Manejo de formularios complejos usando React Hook Form.
+* Administración del estado global con Zustand.
+* Inspección del estado mediante Redux DevTools.
+* Manejo de notificaciones para mejorar la experiencia del usuario.
+* Organización de componentes y estructura del proyecto.
+
